@@ -1,0 +1,15 @@
+{
+  "name": "water-drunk",
+  "version": "1.0.0",
+  "description": "Seguimiento de consumo de agua diario",
+  "main": "index.html",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
